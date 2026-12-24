@@ -6,7 +6,6 @@ Real-time punch counter and classifier. It tracks your pose through a webcam and
 - **Pose tracking:** MediaPipe pose landmarks via OpenCV webcam capture.
 - **Punch detection:** a per-arm state machine on shoulder-width-normalized wrist motion, with guards for occlusion and double counts.
 - **Punch type:** a scikit-learn Random Forest trained on the [BoxingVI](https://arxiv.org/abs/2511.16524) skeleton dataset.
-- **Validation:** cross-validation grouped by source video to avoid data leakage (~0.34 macro-F1 on held-out videos vs ~0.15 for random guessing).
 
 ## Run it
 Requires Python 3.11.
