@@ -25,3 +25,6 @@ python train_classifier.py
 Work in progress.
 - Implementing form correction and drills
 - Improving model accuracy
+
+## Credit
+Being made with the coaches for the team at my gym, KŌVA MMA & Fitness.
