@@ -27,4 +27,4 @@ Work in progress.
 - Improving model accuracy
 
 ## Credit
-Being made with the coaches for the team at my gym, KŌVA MMA & Fitness [kovagym.com].
+Coach Jihad and Coach Zain at my gym, KŌVA MMA & Fitness [kovagym.com].
